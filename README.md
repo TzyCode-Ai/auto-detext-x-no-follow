@@ -43,4 +43,4 @@ This script does not use the official X (Twitter) API. Use responsibly.
 
 Your requests may be limited if you run it too often.
 
-Be careful with your cookies — leaking them may risk your account security.
+Be careful with your cookies leaking them may risk your account security.
