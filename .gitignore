@@ -1,0 +1,29 @@
+# Jangan pernah commit kredensial
+.env
+
+# Folder data hasil scraping / export
+data/
+
+# File CSV hasil cek followback
+non_followback_*.csv
+
+# File sementara / cache Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Cache & logs
+*.log
+*.sqlite3
+*.db
+
+# Mac / VSCode / OS junk
+.DS_Store
+.vscode/
+.idea/

@@ -1,0 +1,4 @@
+python-dotenv>=1.0.1
+rich>=13.7.1
+twitter-api-client>=0.9.8
+requests>=2.32.3
